@@ -1,0 +1,12 @@
+project = 'G15 — Valorisation du lactosérum en lactose cristallisé : optimisation de la concentration sous vide et de la cristallisation contrôlée.'
+author = 'Karima Elrahabi ; Morjan Fatima Zahra'
+copyright = '2026, ' + author
+language = 'fr'
+extensions = ['sphinx.ext.mathjax', 'sphinx.ext.githubpages']
+html_theme = 'alabaster'
+html_title = project
+html_static_path = ['_static']
+html_css_files = ['custom.css']
+html_theme_options = {'fixed_sidebar': True, 'page_width': '1160px', 'sidebar_width': '260px'}
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+nitpicky = True
