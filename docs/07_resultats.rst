@@ -56,7 +56,7 @@ Résultats du cas de référence
    :header-rows: 1
    :widths: auto
 
-Les valeurs DWSIM sont lues dans le fichier de simulation. Les valeurs Python sont celles du modèle de :doc:`05_python`. Le tableau est produit par le script ``Resultats/generer_comparaison.py``.
+Les valeurs DWSIM sont lues dans le fichier de simulation. Les valeurs Python sont celles du modèle de :doc:`05_python`.
 
 Les bilans de matière des deux modèles sont presque identiques jusqu'à l'évaporation : 729,2 kg/h d'eau retirée par l'osmose inverse, 174,0 kg/h évaporés, et un sirop de 87,0 kg/h. Les écarts apparaissent à la cristallisation et à la séparation.
 
@@ -151,12 +151,3 @@ Aucune donnée d'usine n'est disponible dans cette étude. Les indices de plausi
 * Les conditions de l'étude (sirop à 60 % de matière sèche, cristallisation vers 15 °C) sont dans les plages industrielles de la littérature (voir :doc:`10_references`).
 
 Le rendement calculé (86 à 88 %) est un maximum thermodynamique : il suppose l'équilibre atteint et une solubilité dans l'eau pure. Un procédé industriel classique récupère moins de lactose : le brevet US 11174523 indique qu'environ 30 % du lactose du perméat n'est pas récupéré. Pour valider les résultats, il faudrait des mesures : le rendement réel, la teneur en lactose de la liqueur mère, et la granulométrie des cristaux, que ni DWSIM ni Python ne calculent ici.
-
-Reproduire les résultats
-----------------------------------------------------------------------
-
-Le script ``Resultats/generer_comparaison.py`` produit le tableau ``Resultats/comparaison.csv``. Il nécessite la bibliothèque ``matplotlib`` et se lance depuis la racine du dépôt :
-
-.. code-block:: text
-
-   python Resultats/generer_comparaison.py
