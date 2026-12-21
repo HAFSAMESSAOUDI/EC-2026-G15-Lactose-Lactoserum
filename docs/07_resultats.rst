@@ -54,7 +54,7 @@ Résultats du cas de référence
    :delim: ;
    :encoding: utf-8-sig
    :header-rows: 1
-   :widths: 38 9 12 12 17 12
+   :widths: auto
 
 Les valeurs DWSIM sont lues dans le fichier de simulation. Les valeurs Python sont celles du modèle de :doc:`05_python`. Le tableau est produit par le script ``Resultats/generer_comparaison.py``.
 
@@ -120,21 +120,7 @@ On fait varier la matière sèche du sirop entre 50 et 70 %, sans recyclage.
 
 L'énergie « DWSIM » est la somme du chauffage HT-1 (10,68 kW, calculé par DWSIM) et de l'évaporation estimée à la main (2333 kJ/kg).
 
-.. figure:: _static/resultats_rendement.png
-   :alt: Rendement global en fonction de la matière sèche du sirop
-   :width: 80%
-   :align: center
-   :name: fig-resultats-rendement
-
-   Rendement global en lactose selon la matière sèche du sirop, DWSIM et Python.
-
-.. figure:: _static/resultats_energie.png
-   :alt: Énergie totale en fonction de la matière sèche du sirop
-   :width: 80%
-   :align: center
-   :name: fig-resultats-energie
-
-   Énergie thermique totale selon la matière sèche du sirop.
+Le rendement global en lactose augmente avec la matière sèche du sirop : de 78,8 % à 50 % jusqu'à 91,5 % à 70 % avec DWSIM, et de 81,5 % à 92,6 % avec Python. L'énergie thermique totale augmente aussi : de 112,2 à 131,5 kW avec DWSIM, et de 112,4 à 131,8 kW avec Python.
 
 Entre 60 et 70 % de matière sèche, le rendement gagne environ 5 points (DWSIM) alors que l'énergie augmente d'environ 8 kW (+7 %) : le gain de rendement ralentit quand la concentration augmente, alors que le coût en énergie reste proportionnel à l'eau évaporée. La vapeur produite varie linéairement avec la concentration, car l'évaporateur est un séparateur à pourcentage fixe : cette linéarité confirme la cohérence du bilan, mais ce n'est pas un comportement physique prédit par DWSIM.
 
@@ -169,7 +155,7 @@ Le rendement calculé (86 à 88 %) est un maximum thermodynamique : il suppose l
 Reproduire les résultats
 ----------------------------------------------------------------------
 
-Le script ``Resultats/generer_comparaison.py`` produit le tableau ``Resultats/comparaison.csv`` et les deux figures ``resultats_rendement.png`` et ``resultats_energie.png``. Les images sont enregistrées dans ``Resultats/`` et dans ``docs/_static``. Il nécessite la bibliothèque ``matplotlib`` et se lance depuis la racine du dépôt :
+Le script ``Resultats/generer_comparaison.py`` produit le tableau ``Resultats/comparaison.csv``. Il nécessite la bibliothèque ``matplotlib`` et se lance depuis la racine du dépôt :
 
 .. code-block:: text
 
