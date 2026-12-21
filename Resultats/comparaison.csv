@@ -1,1 +1,7 @@
-scenario,grandeur,unite,valeur_DWSIM,valeur_Python,ecart_absolu,ecart_relatif_pct,reference_et_commentaire
+﻿scenario;grandeur;unite;valeur_DWSIM;valeur_Python;ecart_absolu;ecart_relatif_pct;reference_et_commentaire
+sans_recyclage;Eau évaporée;kg/h;174,0;174,0;0,0;0,0;Même bilan : OI puis évaporation à 60 % de matière sèche
+sans_recyclage;Débit de sirop;kg/h;87,0;87,0;0,0;0,0;Même bilan : 87 kg/h à 60 % de matière sèche
+sans_recyclage;Lactose dans le gâteau;kg/h;37,07;37,819;0,749;2,02;"DWSIM : pourcentages de la centrifugeuse (brevet US 9315533) ; Python : solubilité McLeod 2007 et 5 % de liqueur mère retenue"
+sans_recyclage;Récupération du lactose;%;86,2;87,95;1,75;2,03;Lactose du gâteau divisé par les 43 kg/h de lactose alimentés
+sans_recyclage;Produit final sec;kg/h;39,46;40,255;0,795;2,01;Après séchage
+sans_recyclage;Pureté du produit sec;%;93,9;93,95;0,05;0,05;Fraction de lactose dans le produit sec
