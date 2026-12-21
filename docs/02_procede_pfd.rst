@@ -81,7 +81,7 @@ Flowsheet DWSIM
 
 Le schéma ci-dessous est la capture du flowsheet construit dans DWSIM pour le cas de référence, sans recyclage.
 
-.. figure:: _static/pfd_sans_recyclage.png
+.. figure:: _static/pfd_sans_recyclage.jpeg
    :alt: Flowsheet DWSIM du procédé sans recyclage
    :width: 100%
    :align: center
@@ -91,7 +91,7 @@ Le schéma ci-dessous est la capture du flowsheet construit dans DWSIM pour le c
 
 Dans le cas avec recyclage, la liqueur mère est renvoyée vers le mélangeur MIX-1 en passant par le bloc Recycle R-1.
 
-.. figure:: _static/pfd_avec_recyclage.png
+.. figure:: _static/pfd_avec_recyclage.jpeg
    :alt: Flowsheet DWSIM du procédé avec recyclage de la liqueur mère
    :width: 100%
    :align: center
