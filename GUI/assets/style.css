@@ -1,0 +1,700 @@
+/* ==========================================================================
+   LactoSim Studio — Design System « Midnight Sapphire & Champagne Gold »
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+    --bg-canvas: #08111E;
+    --bg-surface: #0F1D2E;
+    --bg-elevated: #152840;
+    --bg-sidebar: #0A1422;
+
+    --txt-main: #F1F5F9;
+    --txt-soft: #CBD5E1;
+    --txt-muted: #94A3B8;
+
+    --gold: #E2B76A;
+    --gold-soft: rgba(226, 183, 106, 0.16);
+    --cyan: #38BDF8;
+    --cyan-soft: rgba(56, 189, 248, 0.14);
+    --teal: #2DD4BF;
+    --emerald: #34D399;
+    --amber: #FB923C;
+
+    --border-subtle: rgba(148, 163, 184, 0.16);
+    --border-strong: rgba(226, 183, 106, 0.42);
+}
+
+/* Arrière-plan principal atmosphérique */
+.stApp {
+    background:
+        radial-gradient(ellipse 65% 45% at 12% 0%, rgba(56, 189, 248, 0.10) 0%, transparent 65%),
+        radial-gradient(ellipse 55% 40% at 90% 100%, rgba(226, 183, 106, 0.08) 0%, transparent 65%),
+        linear-gradient(180deg, #08111E 0%, #0A1525 100%);
+    color: var(--txt-main);
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.block-container {
+    padding-top: 1.4rem;
+    padding-bottom: 3rem;
+    max-width: 1440px;
+}
+
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+header[data-testid="stHeader"] {
+    background: rgba(8, 17, 30, 0.78);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Sidebar obsidienne raffinée */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0A1422 0%, #070F1B 100%);
+    border-right: 1px solid var(--border-subtle);
+}
+
+section[data-testid="stSidebar"] * {
+    color: var(--txt-main);
+}
+
+section[data-testid="stSidebar"] .stMarkdown h1,
+section[data-testid="stSidebar"] .stMarkdown h2,
+section[data-testid="stSidebar"] .stMarkdown h3 {
+    color: var(--gold) !important;
+    font-size: 0.92rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 0.75rem;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: var(--border-subtle);
+    margin: 0.75rem 0;
+}
+
+section[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"] {
+    border-radius: 10px;
+    margin: 2px 8px;
+    padding: 0.48rem 0.8rem;
+    font-weight: 500;
+    transition: all 0.16s ease;
+    border-left: 3px solid transparent;
+}
+
+section[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"]:hover {
+    background: rgba(56, 189, 248, 0.10);
+}
+
+section[data-testid="stSidebar"] a[data-testid="stSidebarNavLink"][aria-current="page"] {
+    background: linear-gradient(90deg, rgba(226, 183, 106, 0.18) 0%, rgba(56, 189, 248, 0.08) 100%);
+    border-left: 3px solid var(--gold);
+    font-weight: 700;
+}
+
+/* Typographie */
+h1, h2, h3, h4 {
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif !important;
+    color: var(--txt-main) !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em;
+}
+
+h3 {
+    font-size: 1.24rem !important;
+    margin-top: 1.15rem !important;
+    margin-bottom: 0.65rem !important;
+}
+
+p, li, label, span {
+    color: var(--txt-soft);
+}
+
+/* En-tête de page Hero */
+.page-header {
+    position: relative;
+    background:
+        radial-gradient(circle at 92% 18%, rgba(226, 183, 106, 0.16) 0%, transparent 45%),
+        linear-gradient(135deg, rgba(15, 29, 48, 0.96) 0%, rgba(19, 39, 64, 0.92) 60%, rgba(14, 28, 47, 0.98) 100%);
+    border: 1px solid var(--border-subtle);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-left: 4px solid var(--gold);
+    border-radius: 16px;
+    padding: 1.35rem 1.7rem;
+    margin-bottom: 1.15rem;
+    box-shadow: 0 14px 36px rgba(2, 8, 18, 0.48);
+    backdrop-filter: blur(14px);
+}
+
+.page-header-eyebrow {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.11em;
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid rgba(226, 183, 106, 0.35);
+    border-radius: 999px;
+    padding: 0.18rem 0.7rem;
+    margin-bottom: 0.55rem;
+}
+
+.page-header-title {
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+    font-size: 1.72rem;
+    font-weight: 800;
+    color: var(--txt-main);
+    margin: 0 0 0.35rem 0;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+}
+
+.page-header-subtitle {
+    font-size: 0.92rem;
+    color: var(--txt-muted);
+    margin: 0;
+    line-height: 1.52;
+    max-width: 980px;
+}
+
+/* Bandeau télémétrie en direct */
+.telemetry-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    align-items: center;
+    background: rgba(15, 29, 48, 0.72);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 0.55rem 0.95rem;
+    margin-bottom: 1.05rem;
+}
+
+.tele-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.8rem;
+    color: var(--txt-soft);
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: rgba(8, 17, 30, 0.55);
+    border: 1px solid var(--border-subtle);
+}
+
+.tele-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.tele-dot.ok { background: var(--emerald); box-shadow: 0 0 8px var(--emerald); }
+.tele-dot.warn { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+.tele-dot.cyan { background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
+.tele-dot.gold { background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+
+/* Cartes génériques glassmorphism */
+.sci-card {
+    background: linear-gradient(180deg, rgba(17, 34, 54, 0.86) 0%, rgba(12, 24, 40, 0.92) 100%);
+    border: 1px solid var(--border-subtle);
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 14px;
+    padding: 1.15rem 1.3rem;
+    margin-bottom: 0.85rem;
+    box-shadow: 0 10px 26px rgba(2, 8, 18, 0.36);
+    backdrop-filter: blur(12px);
+    transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.sci-card:hover {
+    border-color: rgba(56, 189, 248, 0.35);
+}
+
+.sci-card-title {
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--txt-main);
+    margin-bottom: 0.55rem;
+    padding-bottom: 0.48rem;
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sci-muted {
+    color: var(--txt-muted);
+    font-size: 0.87rem;
+    line-height: 1.55;
+}
+
+/* Cartes KPI haute précision */
+.kpi-card {
+    position: relative;
+    background: linear-gradient(180deg, rgba(17, 34, 54, 0.92) 0%, rgba(11, 22, 38, 0.96) 100%);
+    border: 1px solid var(--border-subtle);
+    border-top: 3px solid var(--gold);
+    border-radius: 14px;
+    padding: 1.0rem 1.1rem;
+    box-shadow: 0 8px 22px rgba(2, 8, 18, 0.34);
+    height: 100%;
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(226, 183, 106, 0.5);
+    box-shadow: 0 12px 28px rgba(2, 8, 18, 0.48);
+}
+
+.kpi-card.kpi-navy { border-top-color: var(--cyan); }
+.kpi-card.kpi-gold { border-top-color: var(--gold); }
+.kpi-card.kpi-success { border-top-color: var(--emerald); }
+.kpi-card.kpi-warning { border-top-color: var(--amber); }
+.kpi-card.kpi-danger { border-top-color: #F43F5E; }
+
+.kpi-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--txt-muted);
+    margin-bottom: 0.4rem;
+}
+
+.kpi-value-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+.kpi-value {
+    font-family: "JetBrains Mono", "Inter", monospace;
+    font-size: 1.62rem;
+    font-weight: 700;
+    color: var(--txt-main);
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+
+.kpi-unit {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--gold);
+    background: var(--gold-soft);
+    padding: 0.08rem 0.42rem;
+    border-radius: 6px;
+}
+
+.kpi-sub {
+    font-size: 0.78rem;
+    color: var(--txt-muted);
+    margin-top: 0.42rem;
+    line-height: 1.35;
+}
+
+/* Badges de statut */
+.status-pill {
+    display: inline-block;
+    padding: 0.24rem 0.68rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.status-ok {
+    background: rgba(52, 211, 153, 0.14);
+    color: #6EE7B7;
+    border: 1px solid rgba(52, 211, 153, 0.42);
+}
+
+.status-warn {
+    background: rgba(251, 146, 60, 0.16);
+    color: #FDBA74;
+    border: 1px solid rgba(251, 146, 60, 0.45);
+}
+
+.status-err {
+    background: rgba(244, 63, 94, 0.18);
+    color: #FDA4AF;
+    border: 1px solid rgba(244, 63, 94, 0.45);
+}
+
+.status-gold {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border: 1px solid rgba(226, 183, 106, 0.45);
+}
+
+/* Encadrement propre des graphiques Plotly */
+div[data-testid="stPlotlyChart"] {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 0.35rem;
+    box-shadow: 0 8px 24px rgba(2, 8, 18, 0.30);
+    overflow: hidden;
+}
+
+/* Onglets Streamlit style segmenté moderne */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0.4rem;
+    background: rgba(15, 29, 48, 0.85);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 0.35rem;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: var(--txt-muted);
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 0.45rem 1rem;
+    transition: all 0.15s ease;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    color: var(--txt-main);
+    background: rgba(56, 189, 248, 0.08);
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, rgba(226, 183, 106, 0.22) 0%, rgba(56, 189, 248, 0.14) 100%) !important;
+    color: var(--gold) !important;
+    border: 1px solid rgba(226, 183, 106, 0.55) !important;
+}
+
+/* Boutons & Page links */
+.stButton > button,
+a[data-testid="stPageLink-NavLink"] {
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.86rem;
+    border: 1px solid var(--border-subtle);
+    background: rgba(19, 38, 62, 0.85);
+    color: var(--txt-main);
+    transition: all 0.16s ease;
+}
+
+.stButton > button:hover,
+a[data-testid="stPageLink-NavLink"]:hover {
+    border-color: var(--gold);
+    background: rgba(226, 183, 106, 0.14);
+    color: var(--gold);
+}
+
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #E2B76A 0%, #C99A49 100%);
+    color: #08111E !important;
+    border: 1px solid #F3D393;
+    font-weight: 700;
+}
+
+.stButton > button[kind="primary"]:hover {
+    filter: brightness(1.06);
+    box-shadow: 0 6px 18px rgba(226, 183, 106, 0.32);
+}
+
+.stDownloadButton > button {
+    background: rgba(15, 29, 48, 0.88);
+    color: var(--txt-soft);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.stDownloadButton > button:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+    background: rgba(56, 189, 248, 0.10);
+}
+
+/* Expanders & tableaux */
+div[data-testid="stExpander"] {
+    background: rgba(15, 29, 48, 0.82);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+}
+
+div[data-testid="stDataFrame"] {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 0.25rem;
+}
+
+/* ==========================================================================
+   Cartes Décision Multicritère : Sombre Luxe Cohérent
+   ========================================================================== */
+.mc-card {
+    border-radius: 16px;
+    padding: 1.15rem 1.2rem 1.05rem 1.2rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 12px 28px rgba(2, 8, 18, 0.42);
+    background: linear-gradient(180deg, rgba(17, 34, 54, 0.94) 0%, rgba(11, 22, 38, 0.98) 100%);
+    border: 1px solid var(--border-subtle);
+    transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.mc-card:hover {
+    transform: translateY(-3px);
+}
+
+.mc-card-rank1 {
+    background:
+        radial-gradient(circle at 90% 10%, rgba(226, 183, 106, 0.16) 0%, transparent 50%),
+        linear-gradient(180deg, #162B45 0%, #0D1B2D 100%);
+    border: 1.5px solid rgba(226, 183, 106, 0.72);
+    box-shadow: 0 14px 32px rgba(226, 183, 106, 0.12);
+}
+
+.mc-card-rank2 { border-top: 3px solid var(--cyan); }
+.mc-card-rank3 { border-top: 3px solid var(--teal); }
+.mc-card-rank4 { border-top: 3px solid var(--txt-muted); }
+
+.mc-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.7rem;
+}
+
+.mc-rank-badge {
+    display: inline-block;
+    padding: 0.24rem 0.72rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.mc-rank-1 { background: linear-gradient(135deg, #E2B76A, #C99A49); color: #08111E !important; }
+.mc-rank-2 { background: rgba(56, 189, 248, 0.18); color: #38BDF8 !important; border: 1px solid rgba(56, 189, 248, 0.45); }
+.mc-rank-3 { background: rgba(45, 212, 191, 0.18); color: #2DD4BF !important; border: 1px solid rgba(45, 212, 191, 0.45); }
+.mc-rank-4 { background: rgba(148, 163, 184, 0.16); color: #CBD5E1 !important; border: 1px solid rgba(148, 163, 184, 0.35); }
+
+.mc-score {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 1.62rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--txt-main);
+}
+
+.mc-card-rank1 .mc-score { color: var(--gold); }
+
+.mc-score-denom {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--txt-muted);
+}
+
+.mc-bar-track {
+    width: 100%;
+    height: 5px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.16);
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+}
+
+.mc-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--cyan), var(--gold));
+}
+
+.mc-title {
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+    font-size: 1.0rem;
+    font-weight: 700;
+    line-height: 1.32;
+    color: var(--txt-main);
+    margin-bottom: 0.45rem;
+}
+
+.mc-desc {
+    font-size: 0.81rem;
+    line-height: 1.48;
+    color: var(--txt-muted);
+    margin-bottom: 0.7rem;
+}
+
+.mc-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-bottom: 0.8rem;
+}
+
+.mc-tag {
+    font-size: 0.70rem;
+    font-weight: 600;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    background: rgba(8, 17, 30, 0.55);
+    color: var(--txt-soft);
+}
+
+.mc-kpi-box {
+    border-radius: 10px;
+    padding: 0.68rem 0.78rem;
+    background: rgba(8, 17, 30, 0.65);
+    border: 1px solid var(--border-subtle);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 0.65rem;
+    font-size: 0.78rem;
+    color: var(--txt-muted);
+}
+
+.mc-kpi-box b {
+    color: var(--txt-soft);
+    font-weight: 600;
+}
+
+.mc-kpi-val {
+    font-family: "JetBrains Mono", monospace;
+    color: var(--txt-main);
+    font-weight: 700;
+    font-size: 0.84rem;
+}
+
+/* ==========================================================================
+   Cartes Documentation, Équations & Modèles Scientifiques
+   ========================================================================== */
+.eq-card {
+    background: linear-gradient(180deg, rgba(17, 34, 54, 0.90) 0%, rgba(11, 22, 38, 0.95) 100%);
+    border: 1px solid var(--border-subtle);
+    border-left: 3.5px solid var(--cyan);
+    border-radius: 14px;
+    padding: 1.05rem 1.25rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 8px 22px rgba(2, 8, 18, 0.34);
+}
+
+.eq-card.eq-gold { border-left-color: var(--gold); }
+.eq-card.eq-teal { border-left-color: var(--teal); }
+.eq-card.eq-emerald { border-left-color: var(--emerald); }
+.eq-card.eq-amber { border-left-color: var(--amber); }
+
+.eq-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+}
+
+.eq-title {
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--txt-main);
+}
+
+.eq-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.eq-tag {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.69rem;
+    font-weight: 600;
+    padding: 0.16rem 0.5rem;
+    border-radius: 6px;
+    background: rgba(56, 189, 248, 0.12);
+    color: var(--cyan);
+    border: 1px solid rgba(56, 189, 248, 0.30);
+}
+
+.eq-tag.gold {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border-color: rgba(226, 183, 106, 0.38);
+}
+
+.eq-tag.teal {
+    background: rgba(45, 212, 191, 0.12);
+    color: var(--teal);
+    border-color: rgba(45, 212, 191, 0.32);
+}
+
+.eq-tag.amber {
+    background: rgba(251, 146, 60, 0.14);
+    color: #FDBA74;
+    border-color: rgba(251, 146, 60, 0.35);
+}
+
+.eq-meta {
+    font-size: 0.82rem;
+    color: var(--txt-muted);
+    line-height: 1.5;
+    margin-top: 0.25rem;
+}
+
+.eq-meta b {
+    color: var(--txt-soft);
+}
+
+.doc-callout {
+    background: linear-gradient(135deg, rgba(226, 183, 106, 0.10) 0%, rgba(56, 189, 248, 0.08) 100%);
+    border: 1px solid rgba(226, 183, 106, 0.32);
+    border-radius: 12px;
+    padding: 0.85rem 1.05rem;
+    font-size: 0.86rem;
+    color: var(--txt-soft);
+    line-height: 1.55;
+    margin: 0.55rem 0 0.85rem 0;
+}
+
+.doc-callout code {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.81rem;
+    color: var(--gold);
+    background: rgba(8, 17, 30, 0.55);
+    padding: 0.08rem 0.35rem;
+    border-radius: 5px;
+}
+
+.doc-ref-item {
+    background: rgba(15, 29, 48, 0.72);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.55rem;
+    font-size: 0.86rem;
+    color: var(--txt-soft);
+    line-height: 1.55;
+}
+
+.doc-ref-id {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid rgba(226, 183, 106, 0.38);
+    padding: 0.12rem 0.45rem;
+    border-radius: 6px;
+    margin-right: 0.45rem;
+}
