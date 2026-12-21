@@ -1,4 +1,4 @@
-name: Documentation Sphinx
+﻿name: Documentation Sphinx
 
 on:
   push:
@@ -52,3 +52,5 @@ jobs:
       - name: Publier sur GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+

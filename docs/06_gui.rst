@@ -44,14 +44,10 @@ Les sources sont dans le dossier ``GUI/`` : ``app.py`` (accueil), ``pages/``
    * - 8 · Documentation
      - Équations, hypothèses, limites et références utilisées par le modèle
 
-.. figure:: _static/gui_accueil.png
-   :alt: Page d'accueil de LactoSim Studio
-   :width: 100%
-
-   Page d'accueil au cas nominal. À gauche, le menu des pages et l'état du jumeau
-   (bilans fermés, ébullition possible, MVR actif). En haut, les cinq indicateurs :
-   alimentation 1000 kg/h, matière sèche 60 %, lactose cristallisé 37,55 kg/h,
-   rendement 87,32 % et énergie d'évaporation 123,73 kW.
+Page d'accueil au cas nominal. À gauche, le menu des pages et l'état du jumeau
+(bilans fermés, ébullition possible, MVR actif). En haut, les cinq indicateurs :
+alimentation 1000 kg/h, matière sèche 60 %, lactose cristallisé 37,55 kg/h,
+rendement 87,32 % et énergie d'évaporation 123,73 kW.
 
 Entrées, unités et plages admissibles
 -------------------------------------
@@ -125,22 +121,14 @@ Sorties
 - **Contrôles** : bilans matière de chaque opération (écart inférieur à 10\ :sup:`-9` kg/h).
 - **Export** : graphiques en image, scénarios en CSV ou Excel, documentation en Markdown ou CSV.
 
-.. figure:: _static/gui_process_flow.png
-   :alt: Schéma interactif des opérations
-   :width: 100%
+Page *Process Flow*. Chaque bloc donne le débit et la composition du flux.
+Les boutons du haut sélectionnent l'équipement à régler.
+Le compresseur MVR (boucle en pointillés) récupère la chaleur de la vapeur.
 
-   Page *Process Flow*. Chaque bloc donne le débit et la composition du flux.
-   Les boutons du haut sélectionnent l'équipement à régler.
-   Le compresseur MVR (boucle en pointillés) récupère la chaleur de la vapeur.
-
-.. figure:: _static/gui_cristallisation.png
-   :alt: Page de cristallisation
-   :width: 100%
-
-   Page *Crystallization*. À gauche : charge initiale (43 kg/h de lactose, 34,8 kg/h
-   d'eau) et paliers 45, 30 et 15 °C. À droite : solubilité finale 0,1662 kg/kg,
-   rendement 87,32 %, lactose anhydre cristallisé 37,55 kg/h.
-   Ces valeurs sont les mêmes que dans :doc:`05_python`.
+Page *Crystallization*. À gauche : charge initiale (43 kg/h de lactose, 34,8 kg/h
+d'eau) et paliers 45, 30 et 15 °C. À droite : solubilité finale 0,1662 kg/kg,
+rendement 87,32 %, lactose anhydre cristallisé 37,55 kg/h.
+Ces valeurs sont les mêmes que dans :doc:`05_python`.
 
 Messages d'erreur et alertes
 ----------------------------
@@ -184,12 +172,8 @@ rendement de 92,16 % (contre 87,32 %), une puissance de 80,09 kW (contre 123,73 
 une matière sèche de sortie d'évaporateur de 70 % et une matière sèche de sortie
 d'osmose inverse de 28 %.
 
-.. figure:: _static/gui_optimisation.png
-   :alt: Page d'optimisation SLSQP
-   :width: 100%
-
-   Page *Optimization* (partie basse). Le tableau compare le cas actuel et le cas
-   optimisé : rendement 87,32 % puis 92,16 %, puissance 123,73 kW puis 80,09 kW.
+Page *Optimization* (partie basse). Le tableau compare le cas actuel et le cas
+optimisé : rendement 87,32 % puis 92,16 %, puissance 123,73 kW puis 80,09 kW.
 
 Lancement local
 ---------------

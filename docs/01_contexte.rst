@@ -75,6 +75,13 @@ Les données sont de trois types, qu'il faut distinguer.
    * - Données réelles d'usine
      - Aucune. Cette étude n'utilise pas de mesures industrielles.
    * - Données bibliographiques
-     - Concentration du perméat par évaporation (39 à 56 % de lactose) [WongHartel2014]_ [Halfwerk2023b]_ ; sursaturation industrielle de 1,5 à 2 [Visser1983]_ [Wong2012]_ [Yuping2006]_ ; concentration à 50-60 % de matière sèche [US9315533]_ [US4316749]_ ; solubilité du lactose, de l'ordre de 0,19 g de lactose par g d'eau à 12 °C [US9315533]_ ; évaporation à 65-70 °C puis refroidissement lent jusqu'à 20-25 °C [Halfwerk2023b]_ ; élévation du point d'ébullition (voir :doc:`10_references`).
+     - Concentration du perméat par évaporation (39 à 56 % de lactose) [WongHartel2014]_ [Halfwerk2023b]_ ; sursaturation industrielle de 1,5 à 2 [Visser1983]_ [Wong2012]_ [Yuping2006]_ ; concentration à 50-60 % de matière sèche [US9315533]_ [US4316749]_ ; solubilité du lactose, de l'ordre de 0,19 g de lactose par g d'eau à 12 °C [US9315533]_ ; évaporation à 65-70 °C puis refroidissement lent jusqu'à 20-25 °C [Halfwerk2023b]_ ; élévation du point d'ébullition des solutions concentrées de lactose sous vide [PINTO2025]_ (voir :doc:`10_references`).
    * - Hypothèses pédagogiques
      - Composition du lactosérum (93,8 % d'eau, 4,3 % de lactose, 1 % d'acide citrique, 0,9 % de NaCl) ; l'acide citrique représente les protéines et le NaCl les minéraux ; modèle thermodynamique de Raoult.
+
+Autres sources et outils utilisés
+----------------------------------------------------------------------
+
+Des brevets complètent les données industrielles : la concentration sous vide du lactosérum à 65-80 % de matières sèches [US6048565]_, et une cristallisation à partir d'un concentré à 50-55 % de matières sèches, entré vers 43 °C puis refroidi jusqu'à environ 20 °C [US2439612]_. La solubilité du lactose entre 10 et 90 °C et un essai pilote de concentration à 50-60 % sont décrits dans un travail de l'Universidade Federal de Viçosa [UFV]_.
+
+Côté modèles, le modèle Python utilise la corrélation de solubilité de McLeod [MCLEOD2007]_, les corrélations de capacité thermique de Choi et Okos [CHOIOKOS1986]_ et les tables IAPWS-IF97 pour ajuster la chaleur latente [IAPWS]_. Le procédé est simulé avec le logiciel DWSIM [DWSIM]_.
